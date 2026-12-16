@@ -51,3 +51,7 @@ build/
 .vscode/
 
 .env
+# Added: never commit installed packages, build output or macOS metadata
+node_modules/
+**/target/
+.DS_Store
